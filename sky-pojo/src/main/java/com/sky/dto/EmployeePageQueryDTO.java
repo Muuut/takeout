@@ -1,10 +1,12 @@
 package com.sky.dto;
 
+import io.swagger.annotations.ApiModel;
 import lombok.Data;
 
 import java.io.Serializable;
 
 @Data
+@ApiModel("员工查询条件")
 public class EmployeePageQueryDTO implements Serializable {
 
     //员工姓名
