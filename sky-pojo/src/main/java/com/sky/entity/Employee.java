@@ -1,5 +1,6 @@
 package com.sky.entity;
 
+import com.fasterxml.jackson.annotation.JsonFormat;
 import lombok.AllArgsConstructor;
 import lombok.Builder;
 import lombok.Data;
@@ -14,6 +15,7 @@ import java.time.LocalDateTime;
 @AllArgsConstructor
 public class Employee implements Serializable {
 
+    // 版本控制：用于标识类的序列化版本
     private static final long serialVersionUID = 1L;
 
     private Long id;
