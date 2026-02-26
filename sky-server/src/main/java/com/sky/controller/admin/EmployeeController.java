@@ -85,6 +85,7 @@ public class EmployeeController {
     @PostMapping()
     @ApiOperation(value = "新增员工")
     public Result save(@RequestBody EmployeeDTO employeeDTO){
+        System.out.println("当前线程ID:" + Thread.currentThread().getId());
         log.info("新增员工，员工数据：{}",employeeDTO);
         employeeService.save(employeeDTO);
         return Result.success();
