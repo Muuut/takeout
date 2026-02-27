@@ -10,7 +10,7 @@ import java.io.Serializable;
 @ApiModel(description = "员工数据传输对象")
 public class EmployeeDTO implements Serializable {
 
-    @ApiModelProperty(value = "员工ID", hidden = true) // 隐藏该字段，员工ID自增
+    @ApiModelProperty(value = "员工ID")
     private Long id;
 
     @ApiModelProperty("用户名")
